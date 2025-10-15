@@ -1,0 +1,17 @@
+C:\ProjetS3\gaia\PROJET_GAIA\bin\Debug\PROJET_GAIA.exe.config
+C:\ProjetS3\gaia\PROJET_GAIA\bin\Debug\PROJET_GAIA.exe
+C:\ProjetS3\gaia\PROJET_GAIA\bin\Debug\PROJET_GAIA.pdb
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.csproj.AssemblyReference.cache
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\MainWindow.g.cs
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\Views\Accueil.g.cs
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\App.g.cs
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA_MarkupCompile.cache
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA_MarkupCompile.lref
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\MainWindow.baml
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\Views\Accueil.baml
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.g.resources
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.Properties.Resources.resources
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.csproj.GenerateResource.cache
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.csproj.CoreCompileInputs.cache
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.exe
+C:\ProjetS3\gaia\PROJET_GAIA\obj\Debug\PROJET_GAIA.pdb

@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|c:\\users\\mohamed ismael\\onedrive - groupe esiea\\projetgaia\\gaia\\gaia\\gaia\\bdd.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:bdd.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|c:\\users\\mohamed ismael\\onedrive - groupe esiea\\projetgaia\\gaia\\gaia\\gaia\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\models\\capteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:models\\capteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\viewmodels\\capteurviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:viewmodels\\capteurviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\views\\serre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:views\\serre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\models\\typecapteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:models\\typecapteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\views\\serre.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:views\\serre.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3524DC83-9665-4FAF-A811-B4146D819C3A}|Gaia.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Database.cs",
+              "RelativeDocumentMoniker": "Database.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Database.cs",
+              "RelativeToolTip": "Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T13:10:45.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bdd.sql",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\bdd.sql",
+              "RelativeDocumentMoniker": "bdd.sql",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\bdd.sql",
+              "RelativeToolTip": "bdd.sql",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-28T12:32:49.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Capteur.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Models\\Capteur.cs",
+              "RelativeDocumentMoniker": "Models\\Capteur.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Models\\Capteur.cs",
+              "RelativeToolTip": "Models\\Capteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T12:34:41.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CapteurViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\CapteurViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CapteurViewModel.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\CapteurViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CapteurViewModel.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T13:11:12.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T13:01:15.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T14:48:00.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TypeCapteur.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Models\\TypeCapteur.cs",
+              "RelativeDocumentMoniker": "Models\\TypeCapteur.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Models\\TypeCapteur.cs",
+              "RelativeToolTip": "Models\\TypeCapteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T12:34:56.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "serre.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Views\\serre.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\serre.xaml.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Views\\serre.xaml.cs",
+              "RelativeToolTip": "Views\\serre.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T14:06:50.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-13T13:25:08.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "serre.xaml",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Views\\serre.xaml",
+              "RelativeDocumentMoniker": "Views\\serre.xaml",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\Views\\serre.xaml",
+              "RelativeToolTip": "Views\\serre.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T13:27:48.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T13:25:11.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-13T12:33:17.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Mohamed ismael\\OneDrive - Groupe ESIEA\\projetGaia\\gaia\\gaia\\Gaia\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T12:33:17.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
